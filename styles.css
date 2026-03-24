@@ -1,0 +1,29 @@
+html{
+    background:silver;
+}
+h1{
+color:midnightblue;
+font-weight: bold;
+font-size: 30px;
+
+}
+p{
+    color:black ;
+    font-weight: bold;
+
+}
+h2{
+    color:midnightblue;
+      font-weight: bold;
+}
+li{
+color:black;
+  font-weight: bold;
+
+}
+.circle {
+  width: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
